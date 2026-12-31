@@ -34,13 +34,14 @@ Volunteers are needed to install systems, teach, support teachers, translate int
 
 | File | What it is |
 |---|---|
-| [foss-for-schools.odp](foss-for-schools.odp) | The merged deck: 24 slides, with speaker notes. Edit this one. |
+| [foss-for-schools.odp](foss-for-schools.odp) | The merged deck: 31 slides, with speaker notes. Edit this one. |
 | [foss-for-schools.pdf](foss-for-schools.pdf) | The same slides with fonts embedded. Safest for presenting on another computer. |
 | [foss-for-schools-script.md](foss-for-schools-script.md) | Heading, text, visual and speaker notes for every slide |
+| [images/](images/) | The ten drawings used in the deck, as editable SVG and as PNG |
 | [Free Software.odp](https://gitlab.com/Meenkulambu/linux2school/-/blob/main/Free%20Software.odp) (on GitLab) | Source deck 1, on software freedom. Not stored here until the cartoon licence is confirmed. |
 | [why-linux-facts.odp](why-linux-facts.odp) | Source deck 2, on Linux facts and sources |
 
-The merged deck is in English, for teachers and headmasters. Its goal is that each school tries one FOSS tool within the month. Slides 4, 16 and 23 are audience questions. Slides 8, 12 and 20 are live demos: rehearse them first.
+The merged deck is in English, for teachers and headmasters. Its goal is that each school tries one FOSS tool within the month. Slides 4, 8, 12, 23 and 30 have audience questions. Slides 15, 19 and 27 are live demos: rehearse them first.
 
 ## Fonts
 
@@ -85,19 +86,19 @@ Slide numbers refer to `foss-for-schools.odp`. Sources were checked in December 
 
 | Slide | Topic | Source |
 |---|---|---|
-| 3, 5 | Meaning of free software; four freedoms | [GNU Project](https://www.gnu.org/philosophy/free-sw.html) |
-| 6 | Android uses a Linux-based kernel | [Android documentation](https://source.android.com/docs/core/architecture/kernel) |
-| 6 | Linux on TOP500 supercomputers | [Wikipedia: TOP500](https://en.wikipedia.org/wiki/TOP500) |
-| 4, 6, 17 | Hi-Tech labs in Tamil Nadu | [Asha Chennai, April 2025](https://chennai.ashanet.org/news/2025/08/infrastructure-assessment-report-april-2025-2/) |
-| 7 | Windows 11 requirements | [Microsoft Learn](https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements) |
-| 7, 8 | Linux Mint requirements | [Linux Mint FAQ](https://linuxmint.com/faq.php) |
-| 9 | Windows 10 support dates | [Microsoft Support](https://support.microsoft.com/en-us/windows/windows-10-support-has-ended-on-october-14-2025-2ca8b313-1946-43d3-b55c-2b95b107f281) |
-| 12 | Python turtle | [Python documentation](https://docs.python.org/3/library/turtle.html) |
-| 14 | GeoGebra terms; open source definition | [GeoGebra](https://www.geogebra.org/license), [OSI](https://opensource.org/osd) |
-| 15 | Kerala schools | [The News Minute, 15 May 2019](https://www.thenewsminute.com/kerala/how-switching-linux-based-free-os-saving-kerala-govt-schools-rs-3000-crore-101844) |
-| 18 | Bala Swecha test scores | [MVGR College project page](https://ubadev.dhanushinfotech.com/view-success-story-details/maharaj-vijayaram-gajapathi-raj-college-of-engineering-bala-swecha-virtual-lab-operating-system) |
-| 21 | Trial plan and school permission | [Forum thread](https://forums.tamillinuxcommunity.org/t/call-for-volunteers-bring-linux-and-open-source-to-government-schools-in-coimbatore/3540) |
-| 22 | Dr A.P.J. Abdul Kalam's words | [Speech text, NCAR 2010 (PDF)](https://ncar2010.fsmi.in/sites/default/files/speech_by%20_abdulkalam.pdf) |
+| 5, 6, 8 to 12 | Meaning of free software; four freedoms | [GNU Project](https://www.gnu.org/philosophy/free-sw.html) |
+| 13 | Android uses a Linux-based kernel | [Android documentation](https://source.android.com/docs/core/architecture/kernel) |
+| 13 | Linux on TOP500 supercomputers | [Wikipedia: TOP500](https://en.wikipedia.org/wiki/TOP500) |
+| 4, 13, 24 | Hi-Tech labs in Tamil Nadu | [Asha Chennai, April 2025](https://chennai.ashanet.org/news/2025/08/infrastructure-assessment-report-april-2025-2/) |
+| 14 | Windows 11 requirements | [Microsoft Learn](https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements) |
+| 14, 15 | Linux Mint requirements | [Linux Mint FAQ](https://linuxmint.com/faq.php) |
+| 16 | Windows 10 support dates | [Microsoft Support](https://support.microsoft.com/en-us/windows/windows-10-support-has-ended-on-october-14-2025-2ca8b313-1946-43d3-b55c-2b95b107f281) |
+| 19 | Python turtle | [Python documentation](https://docs.python.org/3/library/turtle.html) |
+| 7, 21 | Open source definition; GeoGebra terms | [GeoGebra](https://www.geogebra.org/license), [OSI](https://opensource.org/osd) |
+| 22 | Kerala schools | [The News Minute, 15 May 2019](https://www.thenewsminute.com/kerala/how-switching-linux-based-free-os-saving-kerala-govt-schools-rs-3000-crore-101844) |
+| 25 | Bala Swecha test scores | [MVGR College project page](https://ubadev.dhanushinfotech.com/view-success-story-details/maharaj-vijayaram-gajapathi-raj-college-of-engineering-bala-swecha-virtual-lab-operating-system) |
+| 28 | Trial plan and school permission | [Forum thread](https://forums.tamillinuxcommunity.org/t/call-for-volunteers-bring-linux-and-open-source-to-government-schools-in-coimbatore/3540) |
+| 29 | Dr A.P.J. Abdul Kalam's words | [Speech text, NCAR 2010 (PDF)](https://ncar2010.fsmi.in/sites/default/files/speech_by%20_abdulkalam.pdf) |
 
 Two figures need care when quoted:
 
@@ -106,7 +107,22 @@ Two figures need care when quoted:
 
 ## Images
 
-The merged deck's diagrams were drawn for it. Its only picture is the Tamil Linux Community logo, which belongs to the community.
+The merged deck uses the Tamil Linux Community logo, which belongs to the community, and ten drawings made for this project. The drawings explain some of the same ideas as the cartoons in source deck 1, but they are new artwork and copy none of it.
+
+| Drawing | Slide | Shows |
+|---|---|---|
+| [01](images/01-who-gives-the-instructions.svg) | 2 | A person gives a computer its steps |
+| [02](images/02-a-program-is-a-list-of-steps.svg) | 3 | A program is a list of steps |
+| [03](images/03-users-control-the-program.svg) | 6 | Users control the program |
+| [04](images/04-the-program-controls-the-users.svg) | 6 | The program controls the users |
+| [05](images/05-freedom-use.svg) | 9 | Freedom to use |
+| [06](images/06-freedom-study.svg) | 10 | Freedom to study |
+| [07](images/07-freedom-share.svg) | 11 | Freedom to share |
+| [08](images/08-freedom-improve.svg) | 12 | Freedom to improve and share changes |
+| [09](images/09-open-and-closed-software.svg) | 7 | Open and closed software |
+| [10](images/10-sharing-builds-a-community.svg) | 29 | Sharing builds a community |
+
+To change a drawing, open its SVG file in [Inkscape](https://inkscape.org/), which is free software. Install the fonts listed above first, because the text stays editable. The drawings were saved with Inkscape 1.4.4.
 
 The source decks contain images that were **not** carried over, because their licences are missing or unconfirmed:
 
@@ -120,6 +136,6 @@ The source decks contain images that were **not** carried over, because their li
 
 ## Licence
 
-The merged deck, its script and this README are licensed under the [GNU Affero General Public License, version 3](https://www.gnu.org/licenses/agpl-3.0.html) (AGPL 3). The full text is in [LICENSE](LICENSE). You may use, change and share them. If you share a changed version, keep the same licence.
+The merged deck, its script, the drawings in `images/` and this README are licensed under the [GNU Affero General Public License, version 3](https://www.gnu.org/licenses/agpl-3.0.html) (AGPL 3). The full text is in [LICENSE](LICENSE). You may use, change and share them. If you share a changed version, keep the same licence.
 
 This licence does not cover the fonts, the software named above, the community logo, or third-party images in the two source decks. Those keep their own terms.
