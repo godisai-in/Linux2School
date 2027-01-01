@@ -36,12 +36,14 @@ Volunteers are needed to install systems, teach, support teachers, translate int
 |---|---|
 | [foss-for-schools.odp](foss-for-schools.odp) | The merged deck: 31 slides, with speaker notes. Edit this one. |
 | [foss-for-schools.pdf](foss-for-schools.pdf) | The same slides with fonts embedded. Safest for presenting on another computer. |
+| [foss-for-schools-tam.odp](foss-for-schools-tam.odp) | The tamil translated version of the `foss-for-schools.odp` file. |
+| [foss-for-schools-tam.pdf](foss-for-schools-tam.pdf) | The same tamil translated slides in PDF format. Safest for presenting in tamil on another computer. |
 | [foss-for-schools-script.md](foss-for-schools-script.md) | Heading, text, visual and speaker notes for every slide |
 | [images/](images/) | The ten drawings used in the deck, as editable SVG and as PNG |
 | [Free Software.odp](https://gitlab.com/Meenkulambu/linux2school/-/blob/main/Free%20Software.odp) (on GitLab) | Source deck 1, on software freedom. Not stored here until the cartoon licence is confirmed. |
 | [why-linux-facts.odp](why-linux-facts.odp) | Source deck 2, on Linux facts and sources |
 
-The merged deck is in English, for teachers and headmasters. Its goal is that each school tries one FOSS tool within the month. Slides 4, 8, 12, 23 and 30 have audience questions. Slides 15, 19 and 27 are live demos: rehearse them first.
+The merged deck is in English and also have tamil translated version, for teachers and headmasters. Its goal is that each school tries one FOSS tool within the month. Slides 4, 8, 12, 23 and 30 have audience questions. Slides 15, 19 and 27 are live demos: rehearse them first.
 
 ## Fonts
 
@@ -82,7 +84,7 @@ The class and subject pairings are suggestions. Check them against your syllabus
 
 ## Sources for the facts
 
-Slide numbers refer to `foss-for-schools.odp`. Sources were checked in December 2026.
+Slide numbers refer to `foss-for-schools.odp` and `foss-for-schools-tam.odp`. Sources were checked in December 2026.
 
 | Slide | Topic | Source |
 |---|---|---|
